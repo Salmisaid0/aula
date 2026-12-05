@@ -76,7 +76,7 @@
   "empty": {
     "noCourses": "Nothing to measure yet",
     "noCoursesBody": "Create your first course and you’ll see your consistency, your accuracy by topic and how your estimated grade rises.",
-    "create": "Create a course with Aula",
+    "create": "Create a course with ENPO AI",
     "nothing": "You haven’t studied yet",
     "nothingBody": "Do today’s plan and come back: you’ll see your minutes, your streak and your progress topic by topic.",
     "goToday": "Go to Today"
@@ -95,7 +95,7 @@
       },
       "creator": {
         "name": "Your first course",
-        "how": "Create a course with Aula."
+        "how": "Create a course with ENPO AI."
       },
       "streak3": {
         "name": "Three days in a row",

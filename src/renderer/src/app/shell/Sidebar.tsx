@@ -122,10 +122,10 @@ export function Sidebar({ todayCount = 0 }: { todayCount?: number }) {
     <nav
       className={cx('relative z-20 flex h-full shrink-0 flex-col overflow-hidden', !reducedMotion && 'transition-[width] duration-[320ms] ease-[cubic-bezier(0.2,0.8,0.2,1)]')}
       style={{ width: sidebarWidth(collapsed, isMac) }}
-      aria-label="Aula"
+      aria-label="ENPO AI"
     >
       <div className={cx('drag flex h-[52px] shrink-0 items-center px-3', isMac ? 'justify-end' : 'justify-between pl-4')}>
-        {!isMac && !collapsed && <span className="t-headline font-serif text-[17px] font-medium tracking-[-0.2px]">Aula</span>}
+        {!isMac && !collapsed && <span className="t-headline font-serif text-[17px] font-medium tracking-[-0.2px]">ENPO AI</span>}
         {/* plegada, el botón pasa a la barra superior (en macOS aquí están los semáforos de la ventana) */}
         {!collapsed && <SidebarToggle />}
       </div>

@@ -37,7 +37,7 @@ describe('panel Acerca de (A6-P1-4)', () => {
 describe('Ayuda → «Apoyar a Aula…»', () => {
   it('en cada sistema e idioma, lo último del menú Ayuda; lleva a la sección de la app, no a la web', async () => {
     const { buildMenuTemplate } = await import('./menu')
-    const labels = { es: 'Apoyar a Aula…', en: 'Support Aula…' } as const
+    const labels = { es: 'Apoyar el proyecto original…', en: 'Support the original project…' } as const
     for (const platform of ['darwin', 'win32', 'linux'] as const) {
       for (const lang of ['es', 'en'] as const) {
         const help = buildMenuTemplate(lang, platform, false).find((m) => m.role === 'help')

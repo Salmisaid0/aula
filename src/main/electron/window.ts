@@ -82,7 +82,7 @@ export function createMainWindow(): BrowserWindow {
     minWidth: 960,
     minHeight: 640,
     show: false,
-    title: 'Aula',
+    title: 'ENPO AI',
     icon: process.platform === 'linux' ? join(__dirname, '../../resources/icon.png') : undefined,
     // macOS: ventana translúcida (el vidrio del sistema se ve bajo la barra lateral, como en la app original).
     backgroundColor: isMac ? '#00000000' : nativeTheme.shouldUseDarkColors ? '#110f0c' : '#f3f0e9',

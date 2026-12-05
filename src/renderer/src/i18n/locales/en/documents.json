@@ -16,8 +16,8 @@
     "imports": "Imported",
     "importedShort": "Imported",
     "recent": "Keep reading",
-    "dropNow": "Drop them and Aula will read them",
-    "kinds": "Aula reads them (scans too) so you can search, highlight and ask about them.",
+    "dropNow": "Drop them and ENPO AI will read them",
+    "kinds": "ENPO AI reads them (scans too) so you can search, highlight and ask about them.",
     "pick": "Add documents",
     "create": "Create document",
     "reading": "Reading “{{name}}”…",
@@ -51,7 +51,7 @@
     "summaryPages_other": "{{count}} pages",
     "summaryMarks_one": "{{count}} annotation",
     "summaryMarks_other": "{{count}} annotations",
-    "byAula": "By Aula"
+    "byENPO AI": "By ENPO AI"
   },
   "search": {
     "title": "In the text",
@@ -103,13 +103,13 @@
   },
   "marks": {
     "empty": "No annotations yet",
-    "emptyBody": "Select text on the page to highlight it, underline it or leave yourself a note. They’re saved in Aula; the file doesn’t change.",
+    "emptyBody": "Select text on the page to highlight it, underline it or leave yourself a note. They’re saved in ENPO AI; the file doesn’t change.",
     "editNote": "Edit note",
     "delete": "Delete",
     "deleteTitle": "Delete this annotation?",
     "deleteBody": "The annotation and its note will be deleted. This can’t be undone.",
     "options": "Annotation options",
-    "byAula": "Suggested by Aula",
+    "byENPO AI": "Suggested by ENPO AI",
     "note": "Note",
     "saveFailed": "Couldn’t save the annotation",
     "kind": {
@@ -140,16 +140,16 @@
     "placeholder": "Something you don’t want to forget…"
   },
   "aula": {
-    "toggle": "Ask Aula about this document",
+    "toggle": "Ask ENPO AI about this document",
     "close": "Close",
     "more": "More options",
     "clear": "Clear answers",
-    "noAI": "Aula needs an AI",
-    "noAIBody": "Pick one in Settings → Your AI so Aula can summarize and explain your documents.",
+    "noAI": "ENPO AI needs an AI",
+    "noAIBody": "Pick one in Settings → Your AI so ENPO AI can summarize and explain your documents.",
     "openSettings": "Open Settings",
     "hello": "I’m reading along with you.",
     "helloBody": "Ask me for a summary, an explanation of something you select, or what in “{{title}}” might be on the exam. I cite pages so you can check.",
-    "ask": "Ask Aula",
+    "ask": "Ask ENPO AI",
     "suggest": {
       "page": "Summarize this page",
       "chapter": "Summarize this chapter",
@@ -169,7 +169,7 @@
       "examFocus": "What’s on the exam?"
     },
     "reading": "Reading the document…",
-    "failed": "Aula couldn’t answer",
+    "failed": "ENPO AI couldn’t answer",
     "goTo": "Go to:",
     "placeholder": "Ask about the document…",
     "send": "Ask",
@@ -210,7 +210,7 @@
   },
   "export": {
     "title": "Create document",
-    "subtitle": "Aula prepares it from your course so you can study on paper or anywhere.",
+    "subtitle": "ENPO AI prepares it from your course so you can study on paper or anywhere.",
     "course": "Course",
     "lessons": "Lessons",
     "scope": {
@@ -247,7 +247,7 @@
     "color": "Color",
     "colorHint": "Saves ink on black-and-white printers.",
     "format": "Format",
-    "preparing": "Aula is preparing the document…",
+    "preparing": "ENPO AI is preparing the document…",
     "failed": "Couldn’t prepare the document",
     "previewNote": "PDF preview; the file is saved as {{format}}.",
     "pages_one": "{{count}} page",

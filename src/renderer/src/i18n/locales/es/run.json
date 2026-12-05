@@ -25,8 +25,8 @@
   },
   "team": "El equipo",
   "skills": "Temas",
-  "findings": "Lo que Aula averiguó",
-  "question": "Aula te pregunta",
+  "findings": "Lo que ENPO AI averiguó",
+  "question": "ENPO AI te pregunta",
   "steps_one": "{{count}} paso",
   "steps_other": "{{count}} pasos",
   "skillStatus": {
@@ -54,7 +54,7 @@
   "notFound": "Este curso ya no se está creando",
   "notFoundBody": "Si terminó, lo tienes en Tus cursos.",
   "notFoundAction": "Volver a Hoy",
-  "canClose": "Puedes seguir usando Aula: el curso se crea en segundo plano.",
+  "canClose": "Puedes seguir usando ENPO AI: el curso se crea en segundo plano.",
   "header": {
     "done": "Curso listo",
     "extendDone": "Cambios aplicados",

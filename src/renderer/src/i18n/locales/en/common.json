@@ -1,12 +1,12 @@
 {
   "app": {
-    "name": "Aula",
+    "name": "ENPO AI",
     "tagline": "Your study companion"
   },
   "nav": {
     "home": "Today",
     "calendar": "Calendar",
-    "chat": "Aula",
+    "chat": "ENPO AI",
     "tools": "Tools",
     "documents": "Documents",
     "inbox": "Inbox",
@@ -28,7 +28,7 @@
     "sampleCourse": "Example course"
   },
   "search": {
-    "placeholder": "Search Aula",
+    "placeholder": "Search ENPO AI",
     "hint": "Courses, lessons, tools, actions",
     "empty": "Nothing here. Try other words."
   },
@@ -69,31 +69,31 @@
     "retry": "Try again in a moment.",
     "screen": "This screen couldn’t be shown. Your courses and progress are safe.",
     "details": "Technical details",
-    "reloadApp": "Reload Aula",
+    "reloadApp": "Reload ENPO AI",
     "goHome": "Go to Today",
-    "reconnecting": "Reconnecting to Aula…"
+    "reconnecting": "Reconnecting to ENPO AI…"
   },
   "approval": {
     "action": {
-      "click": "Aula wants to click “{{label}}”",
-      "navigate": "Aula wants to open “{{label}}”",
-      "download": "Aula wants to download “{{label}}”",
-      "submit": "Aula wants to send “{{label}}”"
+      "click": "ENPO AI wants to click “{{label}}”",
+      "navigate": "ENPO AI wants to open “{{label}}”",
+      "download": "ENPO AI wants to download “{{label}}”",
+      "submit": "ENPO AI wants to send “{{label}}”"
     },
     "allow": "Allow",
     "deny": "No",
     "timeLeft": "Time to answer",
-    "autoDeny": "If you don’t answer, Aula won’t do it ({{seconds}} s)",
+    "autoDeny": "If you don’t answer, ENPO AI won’t do it ({{seconds}} s)",
     "more_one": "And {{count}} more request waiting",
     "more_other": "And {{count}} more requests waiting"
   },
   "aiConsent": {
     "title": "Before using the AI",
-    "lead": "To answer you, grade your answers and build your courses, Aula on your Mac sends data to a third-party AI:",
-    "leadWin": "To answer you, grade your answers and build your courses, Aula on your Windows PC sends data to a third-party AI:",
-    "leadLinux": "To answer you, grade your answers and build your courses, Aula on your Linux computer sends data to a third-party AI:",
-    "leadServer": "To answer you, grade your answers and build your courses, your Aula server sends data to a third-party AI:",
-    "usesAnswers": "what you type and add here, and what’s needed from your courses, your progress and what Aula remembers about you",
+    "lead": "To answer you, grade your answers and build your courses, ENPO AI on your Mac sends data to a third-party AI:",
+    "leadWin": "To answer you, grade your answers and build your courses, ENPO AI on your Windows PC sends data to a third-party AI:",
+    "leadLinux": "To answer you, grade your answers and build your courses, ENPO AI on your Linux computer sends data to a third-party AI:",
+    "leadServer": "To answer you, grade your answers and build your courses, your ENPO AI server sends data to a third-party AI:",
+    "usesAnswers": "what you type and add here, and what’s needed from your courses, your progress and what ENPO AI remembers about you",
     "usesRecordings": "the recordings you add, to transcribe them",
     "policy": "Each service handles that data under its own privacy policy. Luum Labs receives nothing.",
     "change": "You can pick another AI in Settings → Your AI or, on the Mac, a model that runs on the Mac itself.",
@@ -104,35 +104,35 @@
     "accept": "Continue",
     "cancel": "Cancel",
     "declined": "Nothing was sent to the AI.",
-    "demo": "In this demo nothing is sent anywhere: the answers are already recorded. With your Mac, Aula sends what you type and what’s needed from your courses to the AI you choose there (for example Anthropic, OpenAI or Google), and asks you here first, like now."
+    "demo": "In this demo nothing is sent anywhere: the answers are already recorded. With your Mac, ENPO AI sends what you type and what’s needed from your courses to the AI you choose there (for example Anthropic, OpenAI or Google), and asks you here first, like now."
   },
   "sample": {
     "tag": "Example",
-    "hint": "It comes with Aula so you can see how it works. Delete it whenever you like."
+    "hint": "It comes with ENPO AI so you can see how it works. Delete it whenever you like."
   },
   "live": {
-    "title": "Aula’s browser",
+    "title": "ENPO AI’s browser",
     "opening": "Opening…",
     "reload": "Reload",
     "close": "Close",
     "yourTurn": "It’s your turn: the page is yours.",
-    "aulaTurn": "Aula is looking at what you have so far.",
-    "signInHint": "Sign in as usual. Aula doesn’t see or keep your password.",
-    "give": "Let Aula review it",
+    "aulaTurn": "ENPO AI is looking at what you have so far.",
+    "signInHint": "Sign in as usual. ENPO AI doesn’t see or keep your password.",
+    "give": "Let ENPO AI review it",
     "take": "Take control",
     "confirmSignIn": "I’ve signed in",
     "signedIn": "Signed in to {{name}}",
-    "notSignedIn": "Aula can’t see the session yet. Finish signing in and press it again.",
-    "aulaLooking": "Aula is reviewing your page",
+    "notSignedIn": "ENPO AI can’t see the session yet. Finish signing in and press it again.",
+    "aulaLooking": "ENPO AI is reviewing your page",
     "aulaLookingHint": "It only reads: it doesn’t click, type or submit anything. It will tell you in the chat.",
     "typeHere": "Type here",
     "openHere": "Sign in here",
-    "gone": "That browser window has closed. Ask Aula to open it again.",
+    "gone": "That browser window has closed. Ask ENPO AI to open it again.",
     "offLimits": "This page doesn’t open here",
-    "offLimitsHint": "From a phone or tablet, Aula’s browser only opens your study platforms and their sign-in pages, and {{host}} isn’t one of them.",
-    "offLimitsMac": "You can open it on the computer Aula runs on. If it’s a step to sign in to your university, sign in there: Settings → Your platforms.",
+    "offLimitsHint": "From a phone or tablet, ENPO AI’s browser only opens your study platforms and their sign-in pages, and {{host}} isn’t one of them.",
+    "offLimitsMac": "You can open it on the computer ENPO AI runs on. If it’s a step to sign in to your university, sign in there: Settings → Your platforms.",
     "home": "Go to my platform",
-    "refused": "Aula didn’t open {{host}}: from here it only opens your platforms and their sign-in pages.",
-    "refusedMac": "Aula didn’t open {{host}}: it was last driven from a phone or tablet, which only open your platforms. Click the page to carry on from here."
+    "refused": "ENPO AI didn’t open {{host}}: from here it only opens your platforms and their sign-in pages.",
+    "refusedMac": "ENPO AI didn’t open {{host}}: it was last driven from a phone or tablet, which only open your platforms. Click the page to carry on from here."
   }
 }

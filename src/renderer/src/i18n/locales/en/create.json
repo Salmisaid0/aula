@@ -2,7 +2,7 @@
   "draft": {
     "discard": "Discard draft",
     "discardTitle": "Discard this draft?",
-    "discardBody": "The title, notes and materials Aula already read for this course will be deleted.",
+    "discardBody": "The title, notes and materials ENPO AI already read for this course will be deleted.",
     "discardConfirm": "Discard",
     "keep": "Keep the draft",
     "replaceTitle": "You have a course halfway set up",
@@ -44,7 +44,7 @@
   "pages_other": "{{count}} pages",
   "reading": "Reading…",
   "fromPlatform": "Find my materials on {{platform}}",
-  "fromPlatformHint": "Aula uses your signed-in session, only reads, and brings back what the exam covers.",
+  "fromPlatformHint": "ENPO AI uses your signed-in session, only reads, and brings back what the exam covers.",
   "more": "More details (optional)",
   "topics": "What the exam covers",
   "topicsPlaceholder": "Units 3 and 4: trig identities, equations…",
@@ -66,7 +66,7 @@
     }
   },
   "courseLanguage": "Course language",
-  "courseLanguageHint": "Aula explains everything in this language and remembers it for your next courses.",
+  "courseLanguageHint": "ENPO AI explains everything in this language and remembers it for your next courses.",
   "depth": "Course size",
   "depths": {
     "quick": {
@@ -88,7 +88,7 @@
   "creating": "Getting ready…",
   "needTitle": "Type what you want to study",
   "noAI": "Creating courses needs an AI",
-  "noAIBody": "Pick one in Settings: Aula detects what you already have.",
+  "noAIBody": "Pick one in Settings: ENPO AI detects what you already have.",
   "chooseAI": "Choose an AI",
   "removed": "Material removed"
 }

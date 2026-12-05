@@ -7,7 +7,7 @@
     "materials": "Materials"
   },
   "studyNow": "Study now",
-  "refineMenu": "Ask Aula for changes…",
+  "refineMenu": "Ask ENPO AI for changes…",
   "examLine_one": "exam on {{date}}, in {{count}} day",
   "examLine_other": "exam on {{date}}, in {{count}} days",
   "examLineTomorrow": "exam tomorrow, {{date}}",
@@ -48,7 +48,7 @@
     "color": "Color",
     "icon": "Icon",
     "selfPaced": "At my own pace, no exam",
-    "selfPacedHint": "Aula plans without a deadline.",
+    "selfPacedHint": "ENPO AI plans without a deadline.",
     "examTitle": "Exam",
     "examDate": "Exam date",
     "defaultExam": "Exam",
@@ -82,9 +82,9 @@
     "failed": "Couldn’t delete"
   },
   "history": {
-    "title": "Aula’s changes",
-    "body": "What Aula changed in this course (when creating it, when you asked for changes, or from the chat). You can undo any of them.",
-    "empty": "Aula hasn’t changed anything in this course yet.",
+    "title": "ENPO AI’s changes",
+    "body": "What ENPO AI changed in this course (when creating it, when you asked for changes, or from the chat). You can undo any of them.",
+    "empty": "ENPO AI hasn’t changed anything in this course yet.",
     "undo": "Undo",
     "undone": "Changes undone",
     "wasUndone": "Undone",
@@ -92,12 +92,12 @@
     "more_one": "and {{count}} more change",
     "more_other": "and {{count}} more changes",
     "confirmTitle": "Undo these changes?",
-    "alsoUndo_one": "{{count}} later Aula change to the same files is undone too.",
-    "alsoUndo_other": "{{count}} later Aula changes to the same files are undone too.",
+    "alsoUndo_one": "{{count}} later ENPO AI change to the same files is undone too.",
+    "alsoUndo_other": "{{count}} later ENPO AI changes to the same files are undone too.",
     "conflicts_one": "{{count}} part you changed afterwards stays as it is.",
     "conflicts_other": "{{count}} parts you changed afterwards stay as they are.",
     "kinds": {
-      "chat": "Chat with Aula",
+      "chat": "Chat with ENPO AI",
       "tutor": "Tutor",
       "pipeline": "Course creation",
       "automation": "Automation",
@@ -107,9 +107,9 @@
     }
   },
   "changes": {
-    "title": "Ask Aula for changes",
+    "title": "Ask ENPO AI for changes",
     "body": "Tell it what to change or add. The team does it in the background and verifies every exercise.",
-    "undoHint": "You can undo it from “Aula’s changes”.",
+    "undoHint": "You can undo it from “ENPO AI’s changes”.",
     "send": "Ask for changes",
     "where": "Where?",
     "wholeCourse": "The whole course",
@@ -137,14 +137,14 @@
     }
   },
   "freshReadiness": "Your estimated grade appears as soon as you practice your first topic, and sharpens with every exercise.",
-  "selfPaced": "At your own pace: Aula plans without a deadline.",
+  "selfPaced": "At your own pace: ENPO AI plans without a deadline.",
   "addExamDate": "Add exam date",
   "failure": {
     "status": {
       "failed": "Creating this course failed",
       "stopped": "Creation stopped before any topic was written",
       "limit": "Creation stopped at a usage limit",
-      "building": "Aula is creating this course"
+      "building": "ENPO AI is creating this course"
     },
     "title": {
       "failed": "The course couldn’t be created",
@@ -154,19 +154,19 @@
       "quota": "The AI ran out of credit"
     },
     "reason": {
-      "auth": "The AI that Aula uses isn’t signed in, so it couldn’t start writing. Sign in (Settings → Your AI shows you how) and try again.",
-      "network": "Aula couldn’t reach the AI: there was no internet connection or the service didn’t answer. Check your connection and try again.",
-      "notInstalled": "The AI tool Aula uses isn’t installed on this computer. Install it or pick another one in Settings → Your AI.",
+      "auth": "The AI that ENPO AI uses isn’t signed in, so it couldn’t start writing. Sign in (Settings → Your AI shows you how) and try again.",
+      "network": "ENPO AI couldn’t reach the AI: there was no internet connection or the service didn’t answer. Check your connection and try again.",
+      "notInstalled": "The AI tool ENPO AI uses isn’t installed on this computer. Install it or pick another one in Settings → Your AI.",
       "timeout": "The AI took too long to answer and stopped. Trying again usually works.",
       "limit": "An AI usage limit was reached before the course was finished. Nothing is lost: try again when it renews.",
       "noMaterial": "There was nothing to build the content from: add materials, write the topics or allow web search.",
-      "other": "Something went wrong while Aula was preparing the course, and no topic got written. You can try again with the same request.",
-      "stopped": "Creation was paused (you stopped it, or Aula was closed). Nothing is lost: Aula can pick up where it left off.",
+      "other": "Something went wrong while ENPO AI was preparing the course, and no topic got written. You can try again with the same request.",
+      "stopped": "Creation was paused (you stopped it, or ENPO AI was closed). Nothing is lost: ENPO AI can pick up where it left off.",
       "quota": "The AI ran out of credit or quota before writing any topic. Nothing is lost: top up or switch provider and try again."
     },
     "buildingBody": "Topics will show up here as soon as they’re written. You can follow the team’s work in the monitor.",
     "building": {
-      "title": "Aula is still creating this course",
+      "title": "ENPO AI is still creating this course",
       "body": "You can already study the topics that are ready. The rest, the glossary, the formula sheet and the mock exam will show up on their own.",
       "progress": "{{pct}} created"
     },
@@ -224,7 +224,7 @@
   "examWasToday": "It was today",
   "examWasAgo_one": "It was {{count}} day ago",
   "examWasAgo_other": "It was {{count}} days ago",
-  "examPastBody": "How did it go? A short review now and then keeps what you learned from fading; Aula keeps planning without a deadline.",
+  "examPastBody": "How did it go? A short review now and then keeps what you learned from fading; ENPO AI keeps planning without a deadline.",
   "keepReviewing": "Keep reviewing",
   "addNextExam": "Add the next exam",
   "learn": {

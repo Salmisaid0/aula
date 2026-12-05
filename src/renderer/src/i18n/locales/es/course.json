@@ -7,7 +7,7 @@
     "materials": "Materiales"
   },
   "studyNow": "Estudiar ahora",
-  "refineMenu": "Pedir cambios a Aula…",
+  "refineMenu": "Pedir cambios a ENPO AI…",
   "examLine_one": "examen el {{date}}, en {{count}} día",
   "examLine_other": "examen el {{date}}, en {{count}} días",
   "examLineTomorrow": "examen mañana, {{date}}",
@@ -48,7 +48,7 @@
     "color": "Color",
     "icon": "Icono",
     "selfPaced": "A tu ritmo, sin examen",
-    "selfPacedHint": "Aula planifica sin fecha límite.",
+    "selfPacedHint": "ENPO AI planifica sin fecha límite.",
     "examTitle": "Examen",
     "examDate": "Fecha del examen",
     "defaultExam": "Examen",
@@ -82,9 +82,9 @@
     "failed": "No se pudo eliminar"
   },
   "history": {
-    "title": "Cambios de Aula",
-    "body": "Lo que Aula cambió en este curso (al crearlo, al pedirle cambios o desde el chat). Puedes deshacer cualquiera.",
-    "empty": "Aula aún no ha cambiado nada en este curso.",
+    "title": "Cambios de ENPO AI",
+    "body": "Lo que ENPO AI cambió en este curso (al crearlo, al pedirle cambios o desde el chat). Puedes deshacer cualquiera.",
+    "empty": "ENPO AI aún no ha cambiado nada en este curso.",
     "undo": "Deshacer",
     "undone": "Cambios deshechos",
     "wasUndone": "Deshecho",
@@ -92,12 +92,12 @@
     "more_one": "y {{count}} cambio más",
     "more_other": "y {{count}} cambios más",
     "confirmTitle": "¿Deshacer estos cambios?",
-    "alsoUndo_one": "También se deshace {{count}} cambio posterior de Aula en los mismos archivos.",
-    "alsoUndo_other": "También se deshacen {{count}} cambios posteriores de Aula en los mismos archivos.",
+    "alsoUndo_one": "También se deshace {{count}} cambio posterior de ENPO AI en los mismos archivos.",
+    "alsoUndo_other": "También se deshacen {{count}} cambios posteriores de ENPO AI en los mismos archivos.",
     "conflicts_one": "{{count}} parte que cambiaste tú después se queda como está.",
     "conflicts_other": "{{count}} partes que cambiaste tú después se quedan como están.",
     "kinds": {
-      "chat": "Chat con Aula",
+      "chat": "Chat con ENPO AI",
       "tutor": "Tutor",
       "pipeline": "Creación del curso",
       "automation": "Automatización",
@@ -107,9 +107,9 @@
     }
   },
   "changes": {
-    "title": "Pedir cambios a Aula",
+    "title": "Pedir cambios a ENPO AI",
     "body": "Dile qué quieres cambiar o añadir. El equipo lo hace en segundo plano y verifica cada ejercicio.",
-    "undoHint": "Puedes deshacerlo desde «Cambios de Aula».",
+    "undoHint": "Puedes deshacerlo desde «Cambios de ENPO AI».",
     "send": "Pedir cambios",
     "where": "¿Dónde?",
     "wholeCourse": "Todo el curso",
@@ -137,14 +137,14 @@
     }
   },
   "freshReadiness": "Tu nota estimada aparece en cuanto practiques el primer tema; se afina con cada ejercicio.",
-  "selfPaced": "A tu ritmo: Aula planifica sin fecha límite.",
+  "selfPaced": "A tu ritmo: ENPO AI planifica sin fecha límite.",
   "addExamDate": "Añadir fecha de examen",
   "failure": {
     "status": {
       "failed": "La creación de este curso falló",
       "stopped": "La creación se detuvo antes de escribir ningún tema",
       "limit": "La creación se paró por un límite de uso",
-      "building": "Aula está creando este curso"
+      "building": "ENPO AI está creando este curso"
     },
     "title": {
       "failed": "No se pudo crear el curso",
@@ -154,19 +154,19 @@
       "quota": "La IA se quedó sin saldo"
     },
     "reason": {
-      "auth": "La IA que usa Aula no tiene la sesión iniciada, así que no pudo empezar a escribir. Inicia sesión (en Ajustes → Tu IA verás cómo) y vuelve a intentarlo.",
-      "network": "Aula no pudo conectar con la IA: no había conexión a internet o el servicio no respondió. Comprueba tu conexión y vuelve a intentarlo.",
-      "notInstalled": "La herramienta de IA que usa Aula no está instalada en este ordenador. Instálala o elige otra en Ajustes → Tu IA.",
+      "auth": "La IA que usa ENPO AI no tiene la sesión iniciada, así que no pudo empezar a escribir. Inicia sesión (en Ajustes → Tu IA verás cómo) y vuelve a intentarlo.",
+      "network": "ENPO AI no pudo conectar con la IA: no había conexión a internet o el servicio no respondió. Comprueba tu conexión y vuelve a intentarlo.",
+      "notInstalled": "La herramienta de IA que usa ENPO AI no está instalada en este ordenador. Instálala o elige otra en Ajustes → Tu IA.",
       "timeout": "La IA tardó demasiado en responder y se detuvo. Suele funcionar al volver a intentarlo.",
       "limit": "Se alcanzó un límite de uso de la IA antes de terminar. No se pierde nada: vuelve a intentarlo cuando se renueve.",
       "noMaterial": "No había de dónde sacar el contenido: añade materiales, escribe el temario o permite la búsqueda en internet.",
-      "other": "Algo salió mal mientras Aula preparaba el curso y no llegó a escribir ningún tema. Puedes volver a intentarlo con la misma petición.",
-      "stopped": "La creación quedó en pausa (la paraste tú o se cerró Aula). No se pierde nada: Aula puede seguir donde se quedó.",
+      "other": "Algo salió mal mientras ENPO AI preparaba el curso y no llegó a escribir ningún tema. Puedes volver a intentarlo con la misma petición.",
+      "stopped": "La creación quedó en pausa (la paraste tú o se cerró ENPO AI). No se pierde nada: ENPO AI puede seguir donde se quedó.",
       "quota": "La IA se quedó sin saldo o sin cuota antes de escribir ningún tema. No se pierde nada: recarga saldo o cambia de proveedor y vuelve a intentarlo."
     },
     "buildingBody": "Los temas aparecerán aquí en cuanto estén escritos. Puedes seguir el trabajo del equipo en el monitor.",
     "building": {
-      "title": "Aula sigue creando este curso",
+      "title": "ENPO AI sigue creando este curso",
       "body": "Ya puedes estudiar los temas que están listos. Los que faltan, el glosario, las fórmulas y el simulacro irán apareciendo solos.",
       "progress": "Creado al {{pct}}"
     },
@@ -224,7 +224,7 @@
   "examWasToday": "Fue hoy",
   "examWasAgo_one": "Fue hace {{count}} día",
   "examWasAgo_other": "Fue hace {{count}} días",
-  "examPastBody": "¿Qué tal te fue? Un repaso corto de vez en cuando hace que no se te olvide lo aprendido; Aula sigue planificando sin fecha límite.",
+  "examPastBody": "¿Qué tal te fue? Un repaso corto de vez en cuando hace que no se te olvide lo aprendido; ENPO AI sigue planificando sin fecha límite.",
   "keepReviewing": "Seguir repasando",
   "addNextExam": "Añadir el próximo examen",
   "learn": {

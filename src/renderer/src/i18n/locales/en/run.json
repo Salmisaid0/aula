@@ -25,8 +25,8 @@
   },
   "team": "The team",
   "skills": "Topics",
-  "findings": "What Aula found out",
-  "question": "Aula asks you",
+  "findings": "What ENPO AI found out",
+  "question": "ENPO AI asks you",
   "steps_one": "{{count}} step",
   "steps_other": "{{count}} steps",
   "skillStatus": {
@@ -54,7 +54,7 @@
   "notFound": "This course isn’t being created anymore",
   "notFoundBody": "If it finished, you’ll find it under Your courses.",
   "notFoundAction": "Back to Today",
-  "canClose": "Keep using Aula: the course is being created in the background.",
+  "canClose": "Keep using ENPO AI: the course is being created in the background.",
   "header": {
     "done": "Course ready",
     "extendDone": "Changes applied",

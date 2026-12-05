@@ -36,7 +36,7 @@ if (debugSwitch) {
   process.stderr.write(`Aula: --${debugSwitch} no está permitido en la app instalada (not allowed in the installed app)\n`)
   app.exit(1)
 }
-app.setName('Aula')
+app.setName('ENPO AI')
 // Aula como servidor (`--server`): sin ventana ni escritorio; se usa desde los dispositivos por la red privada. Sin GPU (no
 // hay pantalla) y sin actualizarse sola (un servidor se actualiza con su imagen o su paquete).
 const serverMode = isServerMode()

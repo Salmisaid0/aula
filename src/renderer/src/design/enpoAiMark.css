@@ -1,0 +1,20 @@
+.enpo-ai-mark__spark {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.enpo-ai-mark[data-state='thinking'] .enpo-ai-mark__spark,
+.enpo-ai-mark[data-state='working'] .enpo-ai-mark__spark {
+  animation: enpo-ai-spark 1.8s ease-in-out infinite;
+}
+
+.enpo-ai-mark[data-state='done'] .enpo-ai-mark__spark { transform: scale(1.2); }
+
+@keyframes enpo-ai-spark {
+  0%, 100% { opacity: 0.72; transform: scale(0.88); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enpo-ai-mark .enpo-ai-mark__spark { animation: none !important; }
+}

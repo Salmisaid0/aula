@@ -4,7 +4,7 @@
     "unread_one": "{{count}} unread",
     "unread_other": "{{count}} unread",
     "allRead": "All caught up",
-    "what": "What Aula did for you while you weren’t looking",
+    "what": "What ENPO AI did for you while you weren’t looking",
     "attention_one": "{{count}} needs you",
     "attention_other": "{{count}} need you"
   },
@@ -32,7 +32,7 @@
     "offer": "Exam to prepare for",
     "followup": "Follow-up",
     "automation": "Automation",
-    "system": "Aula",
+    "system": "ENPO AI",
     "problem": "Needs you",
     "digest": "Notification summary"
   },
@@ -88,18 +88,18 @@
   "why": {
     "platform": "Checking your platform turned up something new.",
     "platformNamed": "Your automation “{{name}}” found something new on your platform.",
-    "reminder": "Aula reminds you before each deadline and exam in your calendar.",
-    "summary": "It’s your “Aula always on” summary: what you have today and what’s coming.",
+    "reminder": "ENPO AI reminds you before each deadline and exam in your calendar.",
+    "summary": "It’s your “ENPO AI always on” summary: what you have today and what’s coming.",
     "offer": "An exam is coming up and you don’t have a course for it yet.",
-    "followup": "Aula scheduled this follow-up during a conversation to let you know when there was news.",
+    "followup": "ENPO AI scheduled this follow-up during a conversation to let you know when there was news.",
     "automation": "It’s the result of one of your automations.",
     "automationNamed": "It’s the result of your automation “{{name}}”.",
     "problem": "Something went wrong and needs you: failures are always reported.",
-    "system": "It’s a note from Aula about how its own work is going."
+    "system": "It’s a note from ENPO AI about how its own work is going."
   },
   "empty": {
     "title": "Nothing pending",
-    "body": "When Aula does something for you (the morning summary, a reminder, what’s new on your platform), you’ll see it here.",
+    "body": "When ENPO AI does something for you (the morning summary, a reminder, what’s new on your platform), you’ll see it here.",
     "filteredTitle": "Nothing here",
     "filteredBody": "Try another filter or clear the search.",
     "snoozedTitle": "Nothing snoozed",
@@ -117,7 +117,7 @@
     "retry": "Retry"
   },
   "proactive": {
-    "title": "Aula always on",
+    "title": "ENPO AI always on",
     "off": "Off",
     "on": "On",
     "paused": "Paused",
@@ -126,7 +126,7 @@
     "next": "Next: {{what}} · {{when}}",
     "nothing": "Nothing scheduled",
     "offer": "Every morning it summarizes your day, reminds you before deadlines and exams and checks your platform, even with the window closed. On your platform it only reads.",
-    "offer_device": "Every morning it summarizes your day, reminds you before deadlines and exams and checks your platform, even when Aula isn’t open on your computer. On your platform it only reads.",
+    "offer_device": "Every morning it summarizes your day, reminds you before deadlines and exams and checks your platform, even when ENPO AI isn’t open on your computer. On your platform it only reads.",
     "activate": "Turn on",
     "resume": "Resume",
     "pause": "Pause",
@@ -134,14 +134,14 @@
     "pauseTomorrow": "Until tomorrow",
     "pauseWeek": "One week",
     "routines": "Routines",
-    "light": "While Aula is open",
-    "lightHint": "Reminders and exam-prep offers are free: they arrive while Aula is open, even with this mode off.",
+    "light": "While ENPO AI is open",
+    "lightHint": "Reminders and exam-prep offers are free: they arrive while ENPO AI is open, even with this mode off.",
     "usage": "Today’s usage",
     "runsLeft_one": "Enough left today for one more check.",
     "runsLeft_other": "Enough left today for about {{count}} more checks.",
     "exhausted": "Today’s budget is used up. Urgent items still come through from a reserve; the rest resumes tomorrow.",
     "upNext": "Coming up",
-    "upNextEmpty": "When you turn on “Aula always on”, this is where you’ll see what it will do and when.",
+    "upNextEmpty": "When you turn on “ENPO AI always on”, this is where you’ll see what it will do and when.",
     "moreDetail": "What it does and when",
     "lessDetail": "Hide the detail"
   },
@@ -166,12 +166,12 @@
     "paused": "Paused",
     "pausedDetail": "It doesn’t check anything until you resume it.",
     "pausedUntilDetail": "It resumes on its own {{when}}.",
-    "noAI": "Aula needs an AI",
+    "noAI": "ENPO AI needs an AI",
     "noAIDetail": "Reminders keep coming; to check your platform and summarize, choose one in Settings.",
     "signIn": "The {{site}} session expired",
-    "signInDetail": "Aula never signs in on its own: do it yourself and check again.",
+    "signInDetail": "ENPO AI never signs in on its own: do it yourself and check again.",
     "aiUnavailable": "Your AI isn’t responding",
-    "aiUnavailableDetail": "{{reason}}. Aula tries again {{when}}; reminders keep coming.",
+    "aiUnavailableDetail": "{{reason}}. ENPO AI tries again {{when}}; reminders keep coming.",
     "budget": "Paused by today’s budget",
     "budgetDetail": "Urgent things keep coming; the rest comes back {{when}}.",
     "failing": "“{{title}}” keeps failing",
@@ -179,17 +179,17 @@
     "fixAI": "Choose in Settings",
     "fixRetry": "Try again",
     "fixBudget": "Adjust",
-    "onMac": "Fix it in Aula on your Mac.",
-    "onWin": "Fix it in Aula on your Windows PC.",
-    "onLinux": "Fix it in Aula on your Linux computer.",
-    "onServer": "The owner of your Aula server fixes it, in Settings."
+    "onMac": "Fix it in ENPO AI on your Mac.",
+    "onWin": "Fix it in ENPO AI on your Windows PC.",
+    "onLinux": "Fix it in ENPO AI on your Linux computer.",
+    "onServer": "The owner of your ENPO AI server fixes it, in Settings."
   },
   "automations": {
     "yours": "Your automations",
     "new": "New automation",
     "count_one": "{{count}} automation",
     "count_other": "{{count}} automations",
-    "overviewTitle": "Aula works for you while you’re away",
+    "overviewTitle": "ENPO AI works for you while you’re away",
     "overviewBody": "Ask it to watch your platform, remind you of dates or prepare a summary at the time you want. It only reads: it never submits, sends or changes anything, and whatever it finds waits for you in your Inbox.",
     "examples": [
       "Check Canvas every day at 8:00 and tell me if there’s anything new",
@@ -197,7 +197,7 @@
       "Remind me of every deadline 24 h and 2 h before",
       "On Fridays at 18:00 tell me what I have pending for next week"
     ],
-    "fromAula": "by Aula",
+    "fromENPO AI": "by ENPO AI",
     "completed": "Finished",
     "paused": "Paused",
     "nextRun": "Next time: {{when}}",
@@ -237,7 +237,7 @@
   "editor": {
     "newTitle": "New automation",
     "editTitle": "Edit automation",
-    "subtitle": "Aula will do it on its own at the right time and leave the result in your Inbox.",
+    "subtitle": "ENPO AI will do it on its own at the right time and leave the result in your Inbox.",
     "name": "Name",
     "namePlaceholder": "Check Canvas",
     "what": "What should I do?",
@@ -279,7 +279,7 @@
     "safety": "On your platform it only reads: it never submits, sends, starts exams or changes anything, and never signs in on its own.",
     "create": "Schedule",
     "save": "Save",
-    "needsWhat": "Write what Aula should do.",
+    "needsWhat": "Write what ENPO AI should do.",
     "invalidSchedule": "The schedule isn’t complete."
   },
   "schedule": {
@@ -306,8 +306,8 @@
     "day": "{{day}} at {{time}}"
   },
   "settingsCard": {
-    "hint": "Turn it on and Aula keeps working for you even with the window closed. There is nothing else to set up.",
-    "hint_device": "Turn it on and Aula keeps working for you even when it isn’t open on your computer. There is nothing else to set up.",
+    "hint": "Turn it on and ENPO AI keeps working for you even with the window closed. There is nothing else to set up.",
+    "hint_device": "Turn it on and ENPO AI keeps working for you even when it isn’t open on your computer. There is nothing else to set up.",
     "style": "Style",
     "styles": {
       "quiet": "Quiet",
@@ -321,13 +321,13 @@
       "custom": "With the numbers you chose by hand."
     },
     "quietHours": "Quiet hours",
-    "quietHint": "Aula schedules nothing, and anything not urgent waits until they end.",
+    "quietHint": "ENPO AI schedules nothing, and anything not urgent waits until they end.",
     "notifications": "Notify me",
     "notificationsHint": "Otherwise everything stays in your Inbox.",
-    "badge": "Unread count on Aula’s icon",
-    "openAtLogin": "Open Aula at login",
-    "openAtLoginHint": "When you close the window, Aula stays in the tray doing what’s scheduled.",
-    "followups": "Let Aula schedule follow-ups",
+    "badge": "Unread count on ENPO AI’s icon",
+    "openAtLogin": "Open ENPO AI at login",
+    "openAtLoginHint": "When you close the window, ENPO AI stays in the tray doing what’s scheduled.",
+    "followups": "Let ENPO AI schedule follow-ups",
     "followupsHint": "“Tonight I’ll check whether the teacher posted the slides and tell you.” They use the same budget.",
     "manage": "Routines and automations",
     "does": [

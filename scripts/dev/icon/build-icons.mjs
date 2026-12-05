@@ -1,4 +1,4 @@
-// Genera el icono de Aula para todas las plataformas a partir de icon-art.mjs (dibujos en SVG) o de paint-art.mjs
+// Genera el icono de ENPO AI para las plataformas compatibles a partir de icon-art.mjs (dibujos en SVG) o de paint-art.mjs
 // (iconos pintados a mano con código). Se ejecuta con el Electron del proyecto (Chromium rasteriza el SVG o pinta el
 // cuadro en un <canvas>, sin dependencias nuevas):
 //
@@ -12,7 +12,7 @@
 // Salida (desde la raíz del repo):
 //   build/icon.png (1024, rejilla de macOS) · build/icon.icns (iconutil, con dibujo propio a 16/32 px)
 //   build/icon.ico (16–256, Windows) · build/icons/<n>x<n>.png (Linux) · resources/icon.png (512, ventana/avisos en Linux)
-//   resources/tray/{trayTemplate,trayTemplate@2x,tray,tray@2x}.png · docs/media/aula-icon.png (512, README)
+//   resources/tray/{trayTemplate,trayTemplate@2x,tray,tray@2x}.png · docs/media/enpo-ai-icon.png (512, README)
 //   Claro, oscuro y tintado (solo las propuestas a tinta, que tienen los tres aspectos):
 //   build/icon.icon/ (Icon Composer) y build/Assets.car (compilado con actool de Xcode 26+): el icono que macOS 26+
 //   cambia con el modo del sistema; los macOS anteriores siguen con icon.icns
@@ -205,7 +205,7 @@ async function buildRepoAssets(id) {
   for (const size of [16, 32, 48, 64, 128, 256, 512])
     write(at(`build/icons/${size}x${size}.png`), await icon(id, { size, platform: 'plain' }))
   write(at('resources/icon.png'), await icon(id, { size: 512, platform: 'plain' }))
-  write(at('docs/media/aula-icon.png'), await icon(id, { size: 512 }))
+  write(at('docs/media/enpo-ai-icon.png'), await icon(id, { size: 512 }))
   // bandeja: plantilla negra para macOS (el sistema la tiñe; vector a la rejilla de píxeles, con la silueta del
   // icono) y en color para Windows/Linux
   const trayShape = PAINTINGS[id]?.tray ?? PROPOSALS[id]?.tray ?? {}

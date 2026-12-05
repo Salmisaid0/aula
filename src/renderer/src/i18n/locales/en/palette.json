@@ -19,7 +19,7 @@
   },
   "actions": {
     "importCourse": "Import a course (.aulapack)",
-    "memory": "What Aula remembers",
+    "memory": "What ENPO AI remembers",
     "themeDark": "Dark mode",
     "themeLight": "Light mode",
     "cursorSystem": "Use the system cursor",
@@ -30,6 +30,6 @@
     "review": "Review {{course}}",
     "exam": "Mock exam: {{course}}",
     "materials": "Add materials to {{course}}",
-    "ask": "Ask Aula"
+    "ask": "Ask ENPO AI"
   }
 }

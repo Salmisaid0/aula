@@ -2,7 +2,7 @@
   "draft": {
     "discard": "Descartar borrador",
     "discardTitle": "¿Descartar este borrador?",
-    "discardBody": "Se borran el título, las notas y los materiales que Aula ya leyó para este curso.",
+    "discardBody": "Se borran el título, las notas y los materiales que ENPO AI ya leyó para este curso.",
     "discardConfirm": "Descartar",
     "keep": "Seguir con el borrador",
     "replaceTitle": "Tienes un curso a medio preparar",
@@ -44,7 +44,7 @@
   "pages_other": "{{count}} páginas",
   "reading": "Leyendo…",
   "fromPlatform": "Buscar mis materiales en {{platform}}",
-  "fromPlatformHint": "Aula usa tu sesión, solo lee y trae lo que entra en el examen.",
+  "fromPlatformHint": "ENPO AI usa tu sesión, solo lee y trae lo que entra en el examen.",
   "more": "Más detalles (opcional)",
   "topics": "Lo que entra en el examen",
   "topicsPlaceholder": "Temas 3 y 4: identidades trigonométricas, ecuaciones…",
@@ -66,7 +66,7 @@
     }
   },
   "courseLanguage": "Idioma del curso",
-  "courseLanguageHint": "Aula te lo explica todo en este idioma y lo recuerda para tus próximos cursos.",
+  "courseLanguageHint": "ENPO AI te lo explica todo en este idioma y lo recuerda para tus próximos cursos.",
   "depth": "Tamaño del curso",
   "depths": {
     "quick": {
@@ -88,7 +88,7 @@
   "creating": "Preparando…",
   "needTitle": "Escribe qué quieres estudiar",
   "noAI": "Para crear cursos hace falta una IA",
-  "noAIBody": "Elige una en Ajustes: Aula detecta lo que ya tienes.",
+  "noAIBody": "Elige una en Ajustes: ENPO AI detecta lo que ya tienes.",
   "chooseAI": "Elegir IA",
   "removed": "Material quitado"
 }

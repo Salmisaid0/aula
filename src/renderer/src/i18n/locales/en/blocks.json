@@ -114,7 +114,7 @@
     "title": "This content can’t be shown",
     "tooDeep": "It was nested too many times.",
     "damaged": "This block is damaged and can’t be read. The rest of the lesson is fine.",
-    "newer": "It’s a kind of content (“{{type}}”) this version of Aula doesn’t know. The rest of the lesson is fine.",
+    "newer": "It’s a kind of content (“{{type}}”) this version of ENPO AI doesn’t know. The rest of the lesson is fine.",
     "failed": "Something went wrong drawing it. The rest of the lesson is fine."
   },
   "preview": {

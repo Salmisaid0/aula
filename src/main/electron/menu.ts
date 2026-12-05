@@ -14,23 +14,23 @@ type Lang = 'es' | 'en'
 
 const TEXT = {
   es: {
-    about: 'Acerca de Aula', settings: 'Ajustes…', services: 'Servicios', hide: 'Ocultar Aula', hideOthers: 'Ocultar otros', showAll: 'Mostrar todo', quit: 'Salir de Aula',
+    about: 'Acerca de ENPO AI', settings: 'Ajustes…', services: 'Servicios', hide: 'Ocultar ENPO AI', hideOthers: 'Ocultar otros', showAll: 'Mostrar todo', quit: 'Salir de ENPO AI',
     file: 'Archivo', newCourse: 'Nuevo curso…', importCourse: 'Importar curso…', close: 'Cerrar ventana',
-    edit: 'Edición', undo: 'Deshacer', redo: 'Rehacer', cut: 'Cortar', copy: 'Copiar', paste: 'Pegar', pasteMatch: 'Pegar con el mismo estilo', del: 'Eliminar', selectAll: 'Seleccionar todo', find: 'Buscar en Aula…',
+    edit: 'Edición', undo: 'Deshacer', redo: 'Rehacer', cut: 'Cortar', copy: 'Copiar', paste: 'Pegar', pasteMatch: 'Pegar con el mismo estilo', del: 'Eliminar', selectAll: 'Seleccionar todo', find: 'Buscar en ENPO AI…',
     view: 'Ver', sidebar: 'Mostrar u ocultar la barra lateral', zoomIn: 'Aumentar', zoomOut: 'Reducir', zoomReset: 'Tamaño real', fullscreen: 'Pantalla completa', reload: 'Recargar', devtools: 'Herramientas de desarrollo',
-    go: 'Ir', home: 'Hoy', chat: 'Aula', calendar: 'Calendario', tools: 'Herramientas', documents: 'Documentos', inbox: 'Novedades', stats: 'Estadísticas', back: 'Atrás', forward: 'Adelante', ask: 'Preguntar a Aula',
+    go: 'Ir', home: 'Hoy', chat: 'ENPO AI', calendar: 'Calendario', tools: 'Herramientas', documents: 'Documentos', inbox: 'Novedades', stats: 'Estadísticas', back: 'Atrás', forward: 'Adelante', ask: 'Preguntar a ENPO AI',
     window: 'Ventana', minimize: 'Minimizar', zoom: 'Zoom', front: 'Traer todo al frente',
-    help: 'Ayuda', report: 'Informar de un problema…', logs: 'Mostrar los registros', data: 'Mostrar la carpeta de datos', support: 'Apoyar a Aula…',
+    help: 'Ayuda', report: 'Informar de un problema…', logs: 'Mostrar los registros', data: 'Mostrar la carpeta de datos', support: 'Apoyar el proyecto original…',
     legal: 'Software libre con la licencia GNU AGPL v3 · Sin ninguna garantía'
   },
   en: {
-    about: 'About Aula', settings: 'Settings…', services: 'Services', hide: 'Hide Aula', hideOthers: 'Hide Others', showAll: 'Show All', quit: 'Quit Aula',
+    about: 'About ENPO AI', settings: 'Settings…', services: 'Services', hide: 'Hide ENPO AI', hideOthers: 'Hide Others', showAll: 'Show All', quit: 'Quit ENPO AI',
     file: 'File', newCourse: 'New Course…', importCourse: 'Import Course…', close: 'Close Window',
-    edit: 'Edit', undo: 'Undo', redo: 'Redo', cut: 'Cut', copy: 'Copy', paste: 'Paste', pasteMatch: 'Paste and Match Style', del: 'Delete', selectAll: 'Select All', find: 'Search Aula…',
+    edit: 'Edit', undo: 'Undo', redo: 'Redo', cut: 'Cut', copy: 'Copy', paste: 'Paste', pasteMatch: 'Paste and Match Style', del: 'Delete', selectAll: 'Select All', find: 'Search ENPO AI…',
     view: 'View', sidebar: 'Show or Hide Sidebar', zoomIn: 'Zoom In', zoomOut: 'Zoom Out', zoomReset: 'Actual Size', fullscreen: 'Full Screen', reload: 'Reload', devtools: 'Developer Tools',
-    go: 'Go', home: 'Today', chat: 'Aula', calendar: 'Calendar', tools: 'Tools', documents: 'Documents', inbox: 'Inbox', stats: 'Statistics', back: 'Back', forward: 'Forward', ask: 'Ask Aula',
+    go: 'Go', home: 'Today', chat: 'ENPO AI', calendar: 'Calendar', tools: 'Tools', documents: 'Documents', inbox: 'Inbox', stats: 'Statistics', back: 'Back', forward: 'Forward', ask: 'Ask ENPO AI',
     window: 'Window', minimize: 'Minimize', zoom: 'Zoom', front: 'Bring All to Front',
-    help: 'Help', report: 'Report a Problem…', logs: 'Show Logs', data: 'Show Data Folder', support: 'Support Aula…',
+    help: 'Help', report: 'Report a Problem…', logs: 'Show Logs', data: 'Show Data Folder', support: 'Support the original project…',
     legal: 'Free software under the GNU AGPL v3 · No warranty'
   }
 } as const
@@ -53,7 +53,7 @@ export function buildMenuTemplate(lang: Lang, platform: NodeJS.Platform, dev: bo
   const mac = platform === 'darwin'
   const cmd = (label: string, command: AppCommand, accelerator?: string): MenuItemConstructorOptions => ({ label, accelerator, click: () => send(command) })
   const appMenu: MenuItemConstructorOptions = {
-    label: 'Aula',
+    label: 'ENPO AI',
     submenu: [
       { label: t.about, role: 'about' },
       { type: 'separator' },
@@ -156,7 +156,7 @@ export function installMenu(): void {
     if (next === lang) return
     lang = next
     Menu.setApplicationMenu(Menu.buildFromTemplate(buildMenuTemplate(next, process.platform, !app.isPackaged)))
-    app.setAboutPanelOptions({ applicationName: 'Aula', applicationVersion: app.getVersion(), copyright: aboutCopyright(next) })
+    app.setAboutPanelOptions({ applicationName: 'ENPO AI', applicationVersion: app.getVersion(), copyright: aboutCopyright(next) })
   }
   apply(getSettings().general.language)
   onSettingsChange((s) => apply(s.general.language))

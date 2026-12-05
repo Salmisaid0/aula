@@ -16,8 +16,8 @@
     "imports": "Importados",
     "importedShort": "Importado",
     "recent": "Seguir leyendo",
-    "dropNow": "Suéltalos y Aula los lee",
-    "kinds": "Aula los lee (también lo escaneado) para que puedas buscar, subrayar y preguntarle.",
+    "dropNow": "Suéltalos y ENPO AI los lee",
+    "kinds": "ENPO AI los lee (también lo escaneado) para que puedas buscar, subrayar y preguntarle.",
     "pick": "Añadir documentos",
     "create": "Crear documento",
     "reading": "Leyendo «{{name}}»…",
@@ -51,7 +51,7 @@
     "summaryPages_other": "{{count}} páginas",
     "summaryMarks_one": "{{count}} marca",
     "summaryMarks_other": "{{count}} marcas",
-    "byAula": "De Aula"
+    "byENPO AI": "De ENPO AI"
   },
   "search": {
     "title": "En el texto",
@@ -103,13 +103,13 @@
   },
   "marks": {
     "empty": "Aún no hay marcas",
-    "emptyBody": "Selecciona texto en la página para resaltarlo, subrayarlo o dejarte una nota. Se guardan en Aula; el archivo no cambia.",
+    "emptyBody": "Selecciona texto en la página para resaltarlo, subrayarlo o dejarte una nota. Se guardan en ENPO AI; el archivo no cambia.",
     "editNote": "Editar la nota",
     "delete": "Eliminar",
     "deleteTitle": "¿Eliminar esta marca?",
     "deleteBody": "Se elimina la marca con su nota. No se puede deshacer.",
     "options": "Opciones de la marca",
-    "byAula": "Propuesta por Aula",
+    "byENPO AI": "Propuesta por ENPO AI",
     "note": "Nota",
     "saveFailed": "No se pudo guardar la marca",
     "kind": {
@@ -140,16 +140,16 @@
     "placeholder": "Lo que no quieres olvidar de aquí…"
   },
   "aula": {
-    "toggle": "Pregúntale a Aula sobre este documento",
+    "toggle": "Pregúntale a ENPO AI sobre este documento",
     "close": "Cerrar",
     "more": "Más opciones",
     "clear": "Borrar las respuestas",
-    "noAI": "Aula necesita una IA",
-    "noAIBody": "Elige una en Ajustes → Tu IA para que Aula resuma y explique tus documentos.",
+    "noAI": "ENPO AI necesita una IA",
+    "noAIBody": "Elige una en Ajustes → Tu IA para que ENPO AI resuma y explique tus documentos.",
     "openSettings": "Abrir Ajustes",
     "hello": "Estoy leyendo contigo.",
     "helloBody": "Pídeme un resumen, que te explique algo que selecciones o que te diga qué partes de «{{title}}» pueden entrar en el examen. Cito las páginas para que puedas comprobarlo.",
-    "ask": "Pídele a Aula",
+    "ask": "Pídele a ENPO AI",
     "suggest": {
       "page": "Resume esta página",
       "chapter": "Resume este capítulo",
@@ -169,7 +169,7 @@
       "examFocus": "¿Qué entra en el examen?"
     },
     "reading": "Leyendo el documento…",
-    "failed": "Aula no pudo responder",
+    "failed": "ENPO AI no pudo responder",
     "goTo": "Ir a:",
     "placeholder": "Pregunta sobre el documento…",
     "send": "Preguntar",
@@ -210,7 +210,7 @@
   },
   "export": {
     "title": "Crear documento",
-    "subtitle": "Aula lo prepara con tu curso para estudiar en papel o en cualquier sitio.",
+    "subtitle": "ENPO AI lo prepara con tu curso para estudiar en papel o en cualquier sitio.",
     "course": "Curso",
     "lessons": "Lecciones",
     "scope": {
@@ -247,7 +247,7 @@
     "color": "Color",
     "colorHint": "Ahorra tinta en impresoras de blanco y negro.",
     "format": "Formato",
-    "preparing": "Aula está preparando el documento…",
+    "preparing": "ENPO AI está preparando el documento…",
     "failed": "No se pudo preparar el documento",
     "previewNote": "Vista previa en PDF; el archivo se guarda en {{format}}.",
     "pages_one": "{{count}} página",

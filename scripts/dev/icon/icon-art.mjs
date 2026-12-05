@@ -51,6 +51,19 @@ const BOX = 824
 const CX = BOX / 2
 const MASK = squirclePath(0, 0, BOX, BOX, 185.4)
 
+/** ENPO AI's distinct app mark: an open book with a learning spark on deep blue. */
+function enpoAI(detail = 'full') {
+  const stroke = detail === 'small' ? 34 : 25
+  const lines = detail === 'small' ? '' : `
+  <path d="M260 385c43-13 79-7 112 13M260 455c43-13 79-7 112 13M564 385c-43-13-79-7-112 13M564 455c-43-13-79-7-112 13" fill="none" stroke="#66849D" stroke-width="18" stroke-linecap="round"/>`
+  return `<rect width="824" height="824" fill="#102A43"/>
+  <path d="M205 281c80-36 156-20 207 34v311c-59-48-133-60-207-24V281Z" fill="#F7F4EC" stroke="#D6E1E8" stroke-width="${stroke}" stroke-linejoin="round"/>
+  <path d="M619 281c-80-36-156-20-207 34v311c59-48 133-60 207-24V281Z" fill="#E5EDF2" stroke="#D6E1E8" stroke-width="${stroke}" stroke-linejoin="round"/>
+  ${lines}
+  <path d="m619 137 20 57 59 20-59 20-20 58-20-58-58-20 58-20 20-57Z" fill="#F5A742"/>
+  <circle cx="619" cy="214" r="12" fill="#FFF4D9"/>`
+}
+
 // Paleta «Papel y luz» (styles.css): papel, ladrillo (#B4502F / #EA9A6C) y sol (#B97A12 / #F2C275).
 const P = {
   paper: '#FBF7EF', paper2: '#F1E8D9', paperEdge: '#E2D3BC', paperShade: '#D6C4A8',
@@ -541,7 +554,8 @@ export const PROPOSALS = {
   // a tinta y acuarela, de la misma mano que el icono de Faro (ink-art.mjs)
   ...INK_PROPOSALS,
   // El umbral: arco de un solo trazo a pincel, suelo y medio sol terracota (umbral-art.mjs)
-  umbral: { name: 'El umbral', art: umbralIcon, tray: { horizon: true } }
+  umbral: { name: 'El umbral', art: umbralIcon, tray: { horizon: true } },
+  enpo: { name: 'ENPO AI', art: enpoAI, tray: { enpo: true } }
 }
 
 export function detailFor(size) {
@@ -596,7 +610,17 @@ export function iconSvg(id, { size, platform = 'mac', detail = detailFor(size), 
  * `horizon`: el arco y el medio sol se apoyan en una línea de horizonte que sobresale un poco por los lados (el icono
  * pintado «sumi-e B», paint-art.mjs); a 32 px la línea entra y sale más fina, como el pincelazo.
  */
-export function traySvg(size, color = '#000000', { horizon = false } = {}) {
+export function traySvg(size, color = '#000000', { horizon = false, enpo = false } = {}) {
+  if (enpo) {
+    const scale = size / 32
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 32 32" shape-rendering="geometricPrecision">
+      <g transform="scale(${scale})" fill="none" stroke="${color}" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M3 9c4-2 8-1.5 13 1.5V27c-5-3-9-3.5-13-1V9Zm26 0c-4-2-8-1.5-13 1.5V27c5-3 9-3.5 13-1V9Z"/>
+        <path d="M6 13c3-.8 5-.5 7 0M6 17c3-.8 5-.5 7 0M26 13c-3-.8-5-.5-7 0M26 17c-3-.8-5-.5-7 0" stroke-width="1.7"/>
+        <path d="m23.5 1 1.2 3.4L28 5.6l-3.3 1.2L23.5 10l-1.2-3.2L19 5.6l3.3-1.2L23.5 1Z" fill="${color}" stroke="none"/>
+      </g>
+    </svg>`
+  }
   const big = size >= 32
   const g = big
     ? { legL: 6.5, legR: 25.5, cy: 15.5, bottom: horizon ? 26 : 28, sw: 3, sunR: 5 }

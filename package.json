@@ -1,8 +1,8 @@
 {
-  "name": "aula",
-  "productName": "Aula",
+  "name": "enpo-ai",
+  "productName": "ENPO AI",
   "version": "0.2.11",
-  "description": "Aula — your study companion: turns your notes, slides and past exams, or any topic, into an interactive course and studies it with you.",
+  "description": "ENPO AI — your study companion: turns your notes, slides and past exams, or any topic, into an interactive course and studies it with you.",
   "author": "Luum Labs",
   "license": "AGPL-3.0-only",
   "private": true,

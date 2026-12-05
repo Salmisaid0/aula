@@ -40,13 +40,13 @@ function menu(s: TrayState): Menu {
   const items: Electron.MenuItemConstructorOptions[] = []
   if (s.status) items.push({ label: s.status, enabled: false }, { type: 'separator' })
   items.push(
-    { label: tr('Abrir Aula', 'Open Aula'), click: () => h.open() },
+    { label: tr('Abrir ENPO AI', 'Open ENPO AI'), click: () => h.open() },
     { label: s.unread > 0 ? tr(`Novedades (${s.unread})`, `Inbox (${s.unread})`) : tr('Novedades', 'Inbox'), click: () => h.inbox() },
     { label: tr('Estudiar ahora', 'Study now'), click: () => h.study() },
     { type: 'separator' },
-    { label: s.paused ? tr('Reanudar Aula siempre activa', 'Resume Aula always on') : tr('Pausar Aula siempre activa', 'Pause Aula always on'), click: () => h.togglePause() },
+    { label: s.paused ? tr('Reanudar ENPO AI siempre activa', 'Resume ENPO AI always on') : tr('Pausar ENPO AI siempre activa', 'Pause ENPO AI always on'), click: () => h.togglePause() },
     { type: 'separator' },
-    { label: tr('Salir de Aula', 'Quit Aula'), role: undefined, click: () => h.quit() }
+    { label: tr('Salir de ENPO AI', 'Quit ENPO AI'), role: undefined, click: () => h.quit() }
   )
   return Menu.buildFromTemplate(items)
 }
@@ -58,7 +58,7 @@ export function showTray(h: TrayHandlers, state: TrayState = last): void {
   handlers = h
   if (!tray) {
     tray = new Tray(image())
-    tray.setToolTip('Aula')
+    tray.setToolTip('ENPO AI')
     // en Windows y Linux un clic abre Aula; el menú, con el botón derecho
     if (process.platform !== 'darwin') tray.on('click', () => handlers?.open())
   }
@@ -69,7 +69,7 @@ export function updateTray(state: TrayState): void {
   last = state
   if (!tray || !handlers) return
   tray.setContextMenu(menu(state))
-  tray.setToolTip(state.unread > 0 ? tr(`Aula · ${state.unread} sin leer`, `Aula · ${state.unread} unread`) : 'Aula')
+  tray.setToolTip(state.unread > 0 ? tr(`ENPO AI · ${state.unread} sin leer`, `ENPO AI · ${state.unread} unread`) : 'ENPO AI')
   if (process.platform === 'darwin') tray.setTitle(state.unread > 0 ? String(state.unread) : '', { fontType: 'monospacedDigit' })
 }
 

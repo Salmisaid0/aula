@@ -76,7 +76,7 @@
   "empty": {
     "noCourses": "Aún no hay nada que medir",
     "noCoursesBody": "Crea tu primer curso y aquí verás tu constancia, tu acierto por tema y cómo sube tu nota estimada.",
-    "create": "Crear un curso con Aula",
+    "create": "Crear un curso con ENPO AI",
     "nothing": "Todavía no has estudiado",
     "nothingBody": "Haz el plan de hoy y vuelve: verás tus minutos, tu racha y tu progreso tema a tema.",
     "goToday": "Ir a Hoy"
@@ -95,7 +95,7 @@
       },
       "creator": {
         "name": "Tu primer curso",
-        "how": "Crea un curso con Aula."
+        "how": "Crea un curso con ENPO AI."
       },
       "streak3": {
         "name": "Tres días seguidos",

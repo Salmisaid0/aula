@@ -116,7 +116,7 @@
     "title": "Este contenido no se puede mostrar",
     "tooDeep": "Estaba anidado demasiadas veces.",
     "damaged": "Este bloque está dañado y no se puede leer. El resto de la lección sigue igual.",
-    "newer": "Es de un tipo («{{type}}») que esta versión de Aula no conoce. El resto de la lección sigue igual.",
+    "newer": "Es de un tipo («{{type}}») que esta versión de ENPO AI no conoce. El resto de la lección sigue igual.",
     "failed": "Algo falló al dibujarlo. El resto de la lección sigue igual."
   },
   "preview": {

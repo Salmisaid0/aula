@@ -4,7 +4,7 @@
     "unread_one": "{{count}} sin leer",
     "unread_other": "{{count}} sin leer",
     "allRead": "Todo al día",
-    "what": "Lo que Aula hizo por ti mientras no mirabas",
+    "what": "Lo que ENPO AI hizo por ti mientras no mirabas",
     "attention_one": "{{count}} te necesita",
     "attention_other": "{{count}} te necesitan"
   },
@@ -32,7 +32,7 @@
     "offer": "Examen sin preparar",
     "followup": "Seguimiento",
     "automation": "Automatización",
-    "system": "Aula",
+    "system": "ENPO AI",
     "problem": "Necesita tu ayuda",
     "digest": "Resumen de avisos"
   },
@@ -88,18 +88,18 @@
   "why": {
     "platform": "La revisión de tu plataforma encontró algo nuevo.",
     "platformNamed": "Tu automatización «{{name}}» encontró algo nuevo en tu plataforma.",
-    "reminder": "Aula te avisa antes de cada entrega y examen de tu calendario.",
-    "summary": "Es tu resumen de «Aula siempre activa»: lo que tienes hoy y lo que viene.",
+    "reminder": "ENPO AI te avisa antes de cada entrega y examen de tu calendario.",
+    "summary": "Es tu resumen de «ENPO AI siempre activa»: lo que tienes hoy y lo que viene.",
     "offer": "Se acerca un examen y aún no tienes un curso para prepararlo.",
-    "followup": "Aula se programó este seguimiento durante una conversación para avisarte cuando hubiera algo.",
+    "followup": "ENPO AI se programó este seguimiento durante una conversación para avisarte cuando hubiera algo.",
     "automation": "Es el resultado de una de tus automatizaciones.",
     "automationNamed": "Es el resultado de tu automatización «{{name}}».",
     "problem": "Algo no salió bien y necesita tu ayuda: los fallos siempre se avisan.",
-    "system": "Es un aviso de Aula sobre cómo va lo que hace sola."
+    "system": "Es un aviso de ENPO AI sobre cómo va lo que hace sola."
   },
   "empty": {
     "title": "No hay nada pendiente",
-    "body": "Cuando Aula haga algo por ti —el resumen de la mañana, un recordatorio, lo nuevo de tu plataforma— lo verás aquí.",
+    "body": "Cuando ENPO AI haga algo por ti —el resumen de la mañana, un recordatorio, lo nuevo de tu plataforma— lo verás aquí.",
     "filteredTitle": "Nada por aquí",
     "filteredBody": "Prueba con otro filtro o borra la búsqueda.",
     "snoozedTitle": "Nada pospuesto",
@@ -117,7 +117,7 @@
     "retry": "Reintentar"
   },
   "proactive": {
-    "title": "Aula siempre activa",
+    "title": "ENPO AI siempre activa",
     "off": "Apagada",
     "on": "Activa",
     "paused": "En pausa",
@@ -126,7 +126,7 @@
     "next": "Próxima: {{what}} · {{when}}",
     "nothing": "Nada programado",
     "offer": "Cada mañana te resume el día, te avisa antes de entregas y exámenes y revisa tu plataforma, también con la ventana cerrada. En tu plataforma solo lee.",
-    "offer_device": "Cada mañana te resume el día, te avisa antes de entregas y exámenes y revisa tu plataforma, aunque no tengas Aula abierta en tu ordenador. En tu plataforma solo lee.",
+    "offer_device": "Cada mañana te resume el día, te avisa antes de entregas y exámenes y revisa tu plataforma, aunque no tengas ENPO AI abierta en tu ordenador. En tu plataforma solo lee.",
     "activate": "Activar",
     "resume": "Reanudar",
     "pause": "Pausar",
@@ -134,14 +134,14 @@
     "pauseTomorrow": "Hasta mañana",
     "pauseWeek": "Una semana",
     "routines": "Rutinas",
-    "light": "Con Aula abierta",
-    "lightHint": "Los recordatorios y los exámenes sin preparar no gastan nada: llegan mientras Aula está abierta, aunque el modo esté apagado.",
+    "light": "Con ENPO AI abierta",
+    "lightHint": "Los recordatorios y los exámenes sin preparar no gastan nada: llegan mientras ENPO AI está abierta, aunque el modo esté apagado.",
     "usage": "Uso de hoy",
     "runsLeft_one": "Hoy queda para una revisión más.",
     "runsLeft_other": "Hoy queda para unas {{count}} revisiones más.",
     "exhausted": "Hoy ya se usó lo previsto. Lo urgente sigue llegando con una reserva; lo demás vuelve mañana.",
     "upNext": "Lo próximo",
-    "upNextEmpty": "Cuando actives «Aula siempre activa», aquí verás lo que hará y cuándo.",
+    "upNextEmpty": "Cuando actives «ENPO AI siempre activa», aquí verás lo que hará y cuándo.",
     "moreDetail": "Qué hace y cuándo",
     "lessDetail": "Ocultar el detalle"
   },
@@ -166,12 +166,12 @@
     "paused": "En pausa",
     "pausedDetail": "No revisa nada hasta que la reanudes.",
     "pausedUntilDetail": "Vuelve sola {{when}}.",
-    "noAI": "Aula necesita una IA",
+    "noAI": "ENPO AI necesita una IA",
     "noAIDetail": "Los recordatorios siguen llegando; para revisar tu plataforma y resumir, elige una en Ajustes.",
     "signIn": "La sesión de {{site}} caducó",
-    "signInDetail": "Aula nunca inicia sesión por su cuenta: hazlo tú y vuelve a revisar.",
+    "signInDetail": "ENPO AI nunca inicia sesión por su cuenta: hazlo tú y vuelve a revisar.",
     "aiUnavailable": "Tu IA no responde",
-    "aiUnavailableDetail": "{{reason}}. Aula vuelve a intentarlo {{when}}; los recordatorios siguen llegando.",
+    "aiUnavailableDetail": "{{reason}}. ENPO AI vuelve a intentarlo {{when}}; los recordatorios siguen llegando.",
     "budget": "Pausada por el presupuesto de hoy",
     "budgetDetail": "Lo urgente sigue llegando; lo demás vuelve {{when}}.",
     "failing": "«{{title}}» está fallando",
@@ -179,17 +179,17 @@
     "fixAI": "Elegir en Ajustes",
     "fixRetry": "Reintentar",
     "fixBudget": "Ajustar",
-    "onMac": "Se arregla en Aula, en tu Mac.",
-    "onWin": "Se arregla en Aula, en tu PC con Windows.",
-    "onLinux": "Se arregla en Aula, en tu equipo Linux.",
-    "onServer": "Lo arregla el propietario de tu servidor de Aula, en Ajustes."
+    "onMac": "Se arregla en ENPO AI, en tu Mac.",
+    "onWin": "Se arregla en ENPO AI, en tu PC con Windows.",
+    "onLinux": "Se arregla en ENPO AI, en tu equipo Linux.",
+    "onServer": "Lo arregla el propietario de tu servidor de ENPO AI, en Ajustes."
   },
   "automations": {
     "yours": "Tus automatizaciones",
     "new": "Nueva automatización",
     "count_one": "{{count}} automatización",
     "count_other": "{{count}} automatizaciones",
-    "overviewTitle": "Aula trabaja por ti mientras no estás",
+    "overviewTitle": "ENPO AI trabaja por ti mientras no estás",
     "overviewBody": "Pídele que vigile tu plataforma, te recuerde fechas o te prepare un resumen a la hora que quieras. Solo lee: nunca entrega, envía ni cambia nada, y lo que encuentre te lo deja en Novedades.",
     "examples": [
       "Revisa Canvas cada día a las 8:00 y avísame si hay algo nuevo",
@@ -197,7 +197,7 @@
       "Recuérdame cada entrega 24 h y 2 h antes",
       "Los viernes a las 18:00 dime qué tengo pendiente para la semana que viene"
     ],
-    "fromAula": "de Aula",
+    "fromENPO AI": "de ENPO AI",
     "completed": "Terminada",
     "paused": "En pausa",
     "nextRun": "Próxima vez: {{when}}",
@@ -237,7 +237,7 @@
   "editor": {
     "newTitle": "Nueva automatización",
     "editTitle": "Editar automatización",
-    "subtitle": "Aula lo hará sola a su hora y te dejará el resultado en Novedades.",
+    "subtitle": "ENPO AI lo hará sola a su hora y te dejará el resultado en Novedades.",
     "name": "Nombre",
     "namePlaceholder": "Revisar Canvas",
     "what": "¿Qué hago?",
@@ -279,7 +279,7 @@
     "safety": "En tu plataforma solo lee: nunca entrega, envía, empieza exámenes ni cambia nada, y no inicia sesión por su cuenta.",
     "create": "Programar",
     "save": "Guardar",
-    "needsWhat": "Escribe qué tiene que hacer Aula.",
+    "needsWhat": "Escribe qué tiene que hacer ENPO AI.",
     "invalidSchedule": "El horario no está completo."
   },
   "schedule": {
@@ -306,8 +306,8 @@
     "day": "el {{day}} a las {{time}}"
   },
   "settingsCard": {
-    "hint": "Enciéndela y Aula sigue trabajando por ti aunque cierres la ventana. No hay nada más que configurar.",
-    "hint_device": "Enciéndela y Aula sigue trabajando por ti aunque no la tengas abierta en tu ordenador. No hay nada más que configurar.",
+    "hint": "Enciéndela y ENPO AI sigue trabajando por ti aunque cierres la ventana. No hay nada más que configurar.",
+    "hint_device": "Enciéndela y ENPO AI sigue trabajando por ti aunque no la tengas abierta en tu ordenador. No hay nada más que configurar.",
     "style": "Estilo",
     "styles": {
       "quiet": "Discreta",
@@ -321,13 +321,13 @@
       "custom": "Con los números que elegiste a mano."
     },
     "quietHours": "Horas de silencio",
-    "quietHint": "Aula no programa nada y lo que no es urgente te espera hasta que terminen.",
+    "quietHint": "ENPO AI no programa nada y lo que no es urgente te espera hasta que terminen.",
     "notifications": "Avisarme con notificaciones",
     "notificationsHint": "Si no, todo queda solo en Novedades.",
-    "badge": "Lo no leído en el icono de Aula",
-    "openAtLogin": "Abrir Aula al iniciar sesión",
-    "openAtLoginHint": "Al cerrar la ventana, Aula sigue en la bandeja haciendo lo programado.",
-    "followups": "Que Aula se programe seguimientos",
+    "badge": "Lo no leído en el icono de ENPO AI",
+    "openAtLogin": "Abrir ENPO AI al iniciar sesión",
+    "openAtLoginHint": "Al cerrar la ventana, ENPO AI sigue en la bandeja haciendo lo programado.",
+    "followups": "Que ENPO AI se programe seguimientos",
     "followupsHint": "«Esta noche miro si el profesor subió las diapositivas y te aviso». Gastan del mismo presupuesto.",
     "manage": "Rutinas y automatizaciones",
     "does": [
